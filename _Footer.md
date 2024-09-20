@@ -1,1 +1,0 @@
-[Índice de rotación](https://globalkamconsultoresretail.com/rotacion-de-stock/#:~:text=El%20%C3%ADndice%20de%20rotaci%C3%B3n%20de%20stock%20se%20calcula%20dividiendo%20el,)%20%2F%20Stock%20medio%20del%20periodo.)
